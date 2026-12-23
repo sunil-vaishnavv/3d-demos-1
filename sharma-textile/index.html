@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sharma Textile — Pehchan, 1965 se | 3D Jaipur Heritage Showroom</title>
+  <meta name="description" content="Sharma Textile (Est. 1965, Johari Bazaar, Jaipur) — Shuddh Kapda, Pakka Bharosa. Walk-in 3D Jaipur heritage textile showroom with holographic browsing for Italian wool suiting, Belgian linen, Egyptian cotton, raw silk, and Banarasi zari brocade." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sharma Textile — Pehchan, 1965 se | 3D Jaipur Heritage Showroom" />
+  <meta property="og:description" content="Explore Sharma Textile's 3D Johari Bazaar heritage showroom with holographic fabric catalogue, weave inspection, tailor meter guide, and 5-step checkout." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sharma Textile — Pehchan, 1965 se" />
+  <meta name="twitter:description" content="Jaipur's heritage gents suiting, shirting, silk & wedding textile showroom since 1965." />
+  <link rel="icon" type="image/png" sizes="32x32" href="./brand/favicon_32.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="./brand/favicon_512.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./brand/favicon_180.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script type="module" crossorigin src="./assets/index-BWVTblxW.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-CCjMaWPq.js">
+  <link rel="modulepreload" crossorigin href="./assets/motion-CRMn2GDj.js">
+  <link rel="modulepreload" crossorigin href="./assets/qrcode-B4aAsJzk.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-BTwOlszo.css">
+</head>
+<body>
+  <!-- Logo Loading Screen: the gold logo fills up from the bottom as the showroom loads -->
+  <div id="loader-overlay" class="loader-overlay" role="status" aria-live="polite">
+    <div id="loader-fill" class="loader-fill" style="--fill: 0">
+      <img class="loader-logo loader-logo--base" src="./brand/sharma_logo_960.png" alt="Sharma Textile, Jaipur" width="960" height="689" fetchpriority="high" />
+      <img class="loader-logo loader-logo--gold" src="./brand/sharma_logo_960.png" alt="" aria-hidden="true" width="960" height="689" />
+    </div>
+    <span id="loader-label" class="loader-sr">Dukaan khul rahi hai...</span>
+  </div>
+
+  <!-- Fixed 3D WebGL Canvas Stage (Strictly Preserved) -->
+  <div id="webgl-stage" aria-label="Sharma Textile 3D Showroom"></div>
+
+  <!-- Seamless Left-Edge Royal Navy Cinematic Gradient Overlay -->
+  <div class="story-scrim" aria-hidden="true"></div>
+
+  <!-- World-Space Interactive Fabric Hotspots & Instant Hover Preview Layer -->
+  <div id="hotspot-layer" class="hotspot-layer" aria-label="Interactive Showroom Fabric Hotspots"></div>
+
+  <!-- Thin Top Scroll Progress Line -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div id="scroll-progress-bar" class="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Slim Single-Line Holographic Top Navigation Bar -->
+  <header class="site-header">
+    <div class="header-left-group">
+      <button type="button" id="nav-hub-btn" class="holo-nav-btn holo-nav-btn--icon" aria-label="Open holographic menu hub">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h12"/></svg>
+      </button>
+      <button type="button" id="brand-home-btn" class="brand-lockup" aria-label="Sharma Textile Home">
+        <img class="brand-logo" src="./brand/sharma_logo_480.png" alt="Sharma Textile, Jaipur" width="480" height="344" decoding="async" />
+      </button>
+    </div>
+
+    <nav class="header-actions" aria-label="Primary storefront navigation">
+
+      <button type="button" id="catalogue-open-btn" class="holo-nav-btn" aria-label="Shop all fabrics">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 4.5-9 4.5-9-4.5L12 3z"/><path d="M3 12l9 4.5 9-4.5"/><path d="M3 16.5l9 4.5 9-4.5"/></svg>
+        <span>Shop</span>
+      </button>
+
+      <button type="button" id="categories-open-btn" class="holo-nav-btn" aria-label="Explore fabric categories">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        <span class="holo-nav-label-desktop">Categories</span>
+      </button>
+
+      <button type="button" id="orders-open-btn" class="holo-nav-btn" aria-label="Open Orders & Saved fabrics">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3.3 8.2L12 13l8.7-4.8M12 22V13"/></svg>
+        <span class="holo-nav-label-desktop">Orders &amp; Saved</span>
+        <span id="orders-nav-count" class="holo-nav-count" style="display:none;">0</span>
+      </button>
+
+      <button type="button" id="search-open-btn" class="holo-nav-btn holo-nav-btn--icon" aria-label="Search fabrics">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      </button>
+
+      <button type="button" id="cart-badge-btn" class="holo-nav-btn holo-nav-btn--gold" aria-label="Open Holographic Shopping Bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l1 13H5L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span>Bag</span>
+        <span id="cart-badge-count" class="holo-nav-count">0</span>
+        <span id="cart-badge-total" class="holo-nav-total">₹0</span>
+      </button>
+
+      <button type="button" id="account-open-btn" class="holo-nav-btn holo-nav-btn--icon" aria-label="Customer account">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.6-3.8 4.6-5.5 8-5.5s6.4 1.7 8 5.5"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Universal Holographic Spatial Overlay Stage (Single Active Panel At A Time) -->
+  <div id="holo-backdrop" class="holo-backdrop" aria-hidden="true"></div>
+  <div id="holo-beam" class="holo-beam" aria-hidden="true"></div>
+  <div id="holo-stage" class="holo-stage" aria-hidden="true">
+    <section id="holo-navhub-panel" class="holo-panel holo-panel--medium" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Holographic Storefront Hub" tabindex="-1"></section>
+    <section id="holo-catalogue-panel" class="holo-panel" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Shop All Fabrics" tabindex="-1"></section>
+    <section id="holo-categories-panel" class="holo-panel" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Fabric Categories Showcase" tabindex="-1"></section>
+    <section id="holo-pdp-panel" class="holo-panel holo-panel--pdp" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Fabric Product Showcase" tabindex="-1"></section>
+    <section id="holo-bag-panel" class="holo-panel holo-panel--bag" role="dialog" aria-modal="true" aria-hidden="true" aria-label="My Shopping Bag" tabindex="-1"></section>
+    <section id="holo-checkout-panel" class="holo-panel" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Secure 5-Step Checkout" tabindex="-1"></section>
+    <section id="holo-orders-panel" class="holo-panel" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Orders & Saved Fabrics" tabindex="-1"></section>
+    <section id="holo-search-panel" class="holo-panel holo-panel--medium" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Search Fabrics" tabindex="-1"></section>
+    <section id="holo-account-panel" class="holo-panel holo-panel--compact" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Customer Account" tabindex="-1"></section>
+    <section id="holo-offers-panel" class="holo-panel holo-panel--medium" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Offers & Coupons" tabindex="-1"></section>
+    <section id="holo-info-panel" class="holo-panel holo-panel--medium" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Sharma Textile Information Hub" tabindex="-1"></section>
+    <section id="holo-admin-panel" class="holo-panel" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Store Admin Console" tabindex="-1"></section>
+  </div>
+
+  <!-- Holographic Confirmation Toast -->
+  <div id="shop-toast" class="shop-toast" role="status" aria-live="polite"></div>
+
+  <!-- 7-Chapter Scroll Story Track (Left Safe Column — Strictly Preserved) -->
+  <main class="story-track">
+    <section class="chapter" data-chapter="1">
+      <article class="chapter-card">
+        <span class="chapter-kicker">Chapter 01 &middot; Subah ka Bazaar</span>
+        <h1 class="chapter-heading">Namaste ji, Sharma Textile mein swagat hai.</h1>
+        <p class="chapter-copy">
+          1965 se har tyohaar, shaadi aur rozmarra ke liye asli gents suiting aur shirting ka ek hi bharosa &mdash; <strong>Shuddh Kapda, Pakka Bharosa</strong>.
+        </p>
+        <div class="scroll-cue">
+          <span class="scroll-cue-dot"></span>
+          <span>Neeche scroll karein &mdash; shutter khulne wala hai</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="chapter" data-chapter="2">
+      <article class="chapter-card">
+        <span class="chapter-kicker">Chapter 02 &middot; Aaiye Andar</span>
+        <h2 class="chapter-heading">Shutter uthta hai, aur shuru hota hai asli kapde ka safar.</h2>
+        <p class="chapter-copy">
+          Lalaji ke saath seedha hamare saagwaan ke counter par chaliye &mdash; jahan har thaan haath se parakh kar sajaya gaya hai.
+        </p>
+      </article>
+    </section>
+
+    <section class="chapter chapter--counter" data-chapter="3">
+      <article id="counter-showcase-card" class="tour-panel" aria-live="polite"></article>
+    </section>
+
+    <section class="chapter" data-chapter="4">
+      <article class="chapter-card">
+        <span class="chapter-kicker">Chapter 04 &middot; Back Counter Packing</span>
+        <h2 class="chapter-heading">Peetal ka Gaj, Masterji ki Kainchi, aur Shahi Packing.</h2>
+        <p class="chapter-copy">
+          Pt. Rameshwar Sharma ji ne 1965 mein jo shuddhata ka waada kiya tha, aaj bhi har suit length pyaar se fold karke sunehri ribbon aur royal box mein pack ki jaati hai.
+        </p>
+      </article>
+    </section>
+
+    <section class="chapter" data-chapter="5">
+      <article class="chapter-card">
+        <span class="chapter-kicker">Chapter 05 &middot; Sharma Textile Bag Ready</span>
+        <h2 class="chapter-heading">Har Shopping Bag Mein Wahi Purana Sammaan.</h2>
+        <p class="chapter-copy">
+          Lalaji aapke pasand kiye kapde Royal Navy aur Gold Sharma Textile bag mein sajate hain aur seedha aage main counter par aapke liye rakh dete hain.
+        </p>
+      </article>
+    </section>
+
+    <section class="chapter" data-chapter="6">
+      <article id="cash-memo-card" class="memo-card-wrap"></article>
+    </section>
+
+    <section class="chapter" data-chapter="7">
+      <article id="visit-shop-card" class="chapter-card visit-card"></article>
+    </section>
+  </main>
+
+  <!-- Dedicated Heritage Storefront Footer (Scrolls cleanly below Chapter 7 without shifting 3D progress) -->
+  <footer id="storefront-footer" class="storefront-footer" aria-label="Sharma Textile Storefront Information"></footer>
+
+</body>
+</html>
